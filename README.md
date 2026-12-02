@@ -76,7 +76,7 @@
 
 ## 🎯 Motivation
 
-> `Beyond the Abstraction`
+> *Beyond the Abstractio*
 
 > **Understand the system. own the freedom.**
 
