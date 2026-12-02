@@ -76,8 +76,8 @@
 
 ## 🎯 Motivation
 
-> “Day One — Not *One Day*”  
-> Every day I build a little more toward the future I want.  
+> `Beyond the Abstraction`
+> **Understand the system. own the freedom.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/ishandutta2007/snk/output-svg-only/github-contribution-grid-snake.svg" alt="e" style="max-width: 100%;">
