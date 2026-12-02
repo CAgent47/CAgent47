@@ -17,7 +17,7 @@
 - 🎯 18 years old, self-taught developer
 - 🐧 GNU/Linux & BSD CLI Lover
 - 💡 Focused on problem-solving & real-world projects
-- 📚 Learning Python, Bash, Networking, DevOps
+- 📚 Learning Python, Bash, Networking, DevOps, C
 - 🔧 Distro: Ubuntu 26.04 LTS GNOME 50
 - 🎮 MTA Scripter With Lua
 
@@ -32,7 +32,7 @@
 ### ⭐ Currently Working With
 - **SQL** 🗄️  
 - **Bash** 🖥️  
-- **Python(Advanced learning)** 🐍
+- **Python** 🐍
 
 
 # Activity
@@ -61,7 +61,7 @@
 
 - 🧰 Python scripts & Linux utilities
 - 📦 Bash automation
-- 📊 SQL database learning & practice
+- 📊 SQL database
 
 ---
 
