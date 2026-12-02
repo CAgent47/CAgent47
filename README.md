@@ -77,7 +77,8 @@
 ## 🎯 Motivation
 
 > `Beyond the Abstraction`
-> **Understand the system. own the freedom.
+
+> **Understand the system. own the freedom.**
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/ishandutta2007/snk/output-svg-only/github-contribution-grid-snake.svg" alt="e" style="max-width: 100%;">
