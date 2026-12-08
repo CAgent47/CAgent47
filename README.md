@@ -165,6 +165,8 @@
   <img src="https://img.shields.io/github/license/CAgent47/Lottery?style=for-the-badge&color=2ea44f" alt="License"/>
 </p>
 
+[![GitHub Streak](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=CAgent47&theme=github_dark)](https://git.io/streak-stats)
+
 <!--
   Optional extra cards. They run on free public servers that are often slow or
   down; GitHub shows only the alt text when they time out. If you want to try
