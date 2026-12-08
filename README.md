@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:12c2e9,50:c471ed,100:f64f59&height=220&section=header&text=Mohammad%20%C2%B7%20CAgent_47&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Self-taught%20Developer%20%C2%B7%20GNU%2FLinux%20%26%20BSD%20Enthusiast&descAlignY=58&descSize=17" alt="Header"/>
+  <img src="Logo/header.svg" alt="Mohammad - CAgent_47" width="100%"/>
 </p>
 
 <p align="center">
@@ -84,7 +84,7 @@
 <!--  CURRENTLY WORKING ON  -  to switch projects, edit ONLY this block: -->
 <!--   1. project name + link      4. features list (left column)        -->
 <!--   2. one-line description     5. coming-next list (right column)    -->
-<!--   3. status + tech badges     6. repo=...  in the card URL at end   -->
+<!--   3. status + tech badges     6. CAgent47/Lottery in the 4 badge URLs -->
 <!-- ================================================================== -->
 
 ## 🚧 Currently Working On
@@ -138,9 +138,14 @@
 </table>
 
 <p align="center">
-  <a href="https://github.com/CAgent47/Lottery">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=CAgent47&repo=Lottery&theme=tokyonight&hide_border=true" alt="A1 Lucky Spin repo card"/>
-  </a>
+  <img src="https://img.shields.io/github/stars/CAgent47/Lottery?style=for-the-badge&logo=github&color=f64f59" alt="Stars"/>
+  <img src="https://img.shields.io/github/forks/CAgent47/Lottery?style=for-the-badge&logo=github&color=c471ed" alt="Forks"/>
+  <img src="https://img.shields.io/github/last-commit/CAgent47/Lottery?style=for-the-badge&color=12c2e9" alt="Last commit"/>
+  <img src="https://img.shields.io/github/repo-size/CAgent47/Lottery?style=for-the-badge&color=2ea44f" alt="Repo size"/>
+</p>
+
+<p align="center">
+  <a href="https://github.com/CAgent47/Lottery"><img src="https://img.shields.io/badge/Open%20the%20repo-%E2%86%92-181717?style=for-the-badge&logo=github&logoColor=white" alt="Open the repo"/></a>
 </p>
 
 <!-- ============================ END OF BLOCK ============================ -->
@@ -150,21 +155,32 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=CAgent47&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CAgent47&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=CAgent47&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=CAgent47&theme=tokyonight&no-frame=true&no-bg=true&column=6&margin-w=8" alt="Trophies"/>
+  <img src="https://img.shields.io/github/followers/CAgent47?label=Followers&style=for-the-badge&logo=github&color=12c2e9" alt="Followers"/>
+  <img src="https://img.shields.io/github/commit-activity/m/CAgent47/Lottery?label=Commits%20%2F%20month&style=for-the-badge&color=c471ed" alt="Commit activity"/>
+  <img src="https://img.shields.io/github/languages/top/CAgent47/Lottery?label=Top%20language&style=for-the-badge&color=f64f59" alt="Top language"/>
+  <img src="https://img.shields.io/github/license/CAgent47/Lottery?style=for-the-badge&color=2ea44f" alt="License"/>
 </p>
 
+<!--
+  Optional extra cards. They run on free public servers that are often slow or
+  down; GitHub shows only the alt text when they time out. If you want to try
+  them, delete these comment markers and check the profile page.
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=CAgent47&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CAgent47&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+</p>
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=CAgent47&theme=tokyonight&no-frame=true&no-bg=true&column=6&margin-w=8" alt="Trophies"/>
+</p>
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=CAgent47&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph"/>
 </p>
+-->
 
 ---
 
@@ -186,5 +202,5 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:f64f59,50:c471ed,100:12c2e9&height=110&section=footer" alt="Footer"/>
+  <img src="Logo/footer.svg" alt="Understand the system. Own the freedom." width="100%"/>
 </p>
