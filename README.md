@@ -40,7 +40,7 @@
 
 - 🎯 18 years old, self-taught developer
 - 🐧 GNU/Linux & BSD CLI lover
-- 🖥️ Daily driver: **Ubuntu 26.04 LTS · GNOME 50**
+- 🖥️ Daily driver: **I Use Arch BTW**
 - 💡 Focused on problem-solving & real-world projects
 - 🎮 MTA scripter with **Lua**
 - 📚 Learning: **C · Networking · Kernel programming**
