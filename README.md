@@ -97,7 +97,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Status-In%20development-2ea44f?style=for-the-badge" alt="Status"/>
-  <img src="https://img.shields.io/badge/Version-1.6.1-f64f59?style=for-the-badge" alt="Version"/>
+  <img src="https://img.shields.io/badge/Version-1.6.5-f64f59?style=for-the-badge" alt="Version"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
@@ -110,28 +110,26 @@
 
 ### ✨ Features
 
-- 🎰 Physics-based spinning wheel
-- 🔒 One play per invoice, enforced in the database
-- 🧾 Purchase-section tracking
-- 📊 Admin dashboard with live stats
-- 🧩 Drag-and-drop wheel layout editor
-- 🎨 Prize, color and quantity management
-- 🗑️ One-tap reset for a purchase section
-- 💾 Database backup & restore (`.db` file)
-- 📴 100% offline · Desktop + Android
-- 🌐 Persian (RTL) interface
+- 🎡 Prize wheel with configurable prizes, counts and colors
+- 🛠️ Admin panel: customers, prizes, wheel layout, purchase sections
+- 🔒 Admin login with temporary lockout after failed attempts
+- 💾 One-tap JSON backup to the Download folder
+- ♻️ Restore that finds the newest backup by itself (also from the admin login screen after a reinstall)
+- 📴 Fully offline, Persian RTL interface
+- 📱 Android app (Kivy + WebView) built automatically with GitHub Actions
 
 </td>
 <td valign="top" width="50%">
 
-### 🧭 Coming Next
+### 🆕 What's new in 1.6.5
 
-- [ ] Export results to Excel / CSV
-- [ ] Verify invoices against the sales database
-- [ ] Multi-branch sync
-- [ ] Prize stock tracking
-- [ ] Printable winner vouchers
-- [ ] More statistics & charts
+- 🐛 Fixed editing customers who already played
+- 🔄 Backup format moved to JSON (old `.db` backups still restore)
+- 🔍 Restore auto-detects the latest backup in Download
+- 🔐 Login-screen restore asks for the current admin password when an admin already exists
+- 📐 Developer credit now visible in landscape mode
+- 🔠 Larger title on the login screen
+- 🚀 Release workflow now attaches the APK for tags with or without `v`
 
 </td>
 </tr>
