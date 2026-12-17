@@ -75,7 +75,7 @@
 ### 🧰 Tools & Platforms
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,ubuntu,git,github,vscode,vim,sqlite,bash&perline=8" alt="Tools"/>
+  <img src="https://skillicons.dev/icons?i=linux,arch,git,github,vscode,vim,sqlite,bash&perline=8" alt="Tools"/>
 </p>
 
 ---
@@ -97,7 +97,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Status-In%20development-2ea44f?style=for-the-badge" alt="Status"/>
-  <img src="https://img.shields.io/badge/Version-1.5.5-f64f59?style=for-the-badge" alt="Version"/>
+  <img src="https://img.shields.io/badge/Version-1.6.1-f64f59?style=for-the-badge" alt="Version"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
