@@ -121,7 +121,7 @@
 </td>
 <td valign="top" width="50%">
 
-### 🆕 What's new in 1.6.5
+### 🆕 What's new in 1.6.9
 
 - 🐛 Fixed editing customers who already played
 - 🔄 Backup format moved to JSON (old `.db` backups still restore)
@@ -130,6 +130,7 @@
 - 📐 Developer credit now visible in landscape mode
 - 🔠 Larger title on the login screen
 - 🚀 Release workflow now attaches the APK for tags with or without `v`
+- 🆕 new animation featuris.
 
 </td>
 </tr>
