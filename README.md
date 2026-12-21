@@ -97,7 +97,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Status-In%20development-2ea44f?style=for-the-badge" alt="Status"/>
-  <img src="https://img.shields.io/badge/Version-1.6.5-f64f59?style=for-the-badge" alt="Version"/>
+  <img src="https://img.shields.io/badge/Version-1.7.0-f64f59?style=for-the-badge" alt="Version"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
@@ -111,6 +111,7 @@
 ### ✨ Features
 
 - 🎡 Prize wheel with configurable prizes, counts and colors
+- 🎬 Animated, show-style experience: wheel entrance, spin stage, neon login screen
 - 🛠️ Admin panel: customers, prizes, wheel layout, purchase sections
 - 🔒 Admin login with temporary lockout after failed attempts
 - 💾 One-tap JSON backup to the Download folder
@@ -121,16 +122,25 @@
 </td>
 <td valign="top" width="50%">
 
-### 🆕 What's new in 1.6.9
+### 🆕 What's new in 1.7.0
+
+- 🎡 Wheel entrance: it grows into place while turning and the prizes pop in one by one
+- 🎯 Spin stage: buttons fade away and the wheel glides to the center of the screen, with a pointer that swings naturally and a small wind-up before the launch
+- ✨ Neon gold focus on fields with tiny sparks running around the border
+- 🔘 Animated buttons: light sweep, press ripple and a breathing spin button
+- 🏷️ Bigger login hero: logo, title and a typewriter line that never stops
+- 💻 Terminal-style developer credit (`$ Developer: CAgent_47` with a block cursor)
+- 🖼️ Landscape screens (tablet, laptop, TV) use a two-column login with the form on the right
+- 🎨 Purchase section placeholder is grey, the chosen section is white
+- ⚙️ Respects the "reduce animations" setting
+
+**Also since 1.6.5**
 
 - 🐛 Fixed editing customers who already played
 - 🔄 Backup format moved to JSON (old `.db` backups still restore)
 - 🔍 Restore auto-detects the latest backup in Download
 - 🔐 Login-screen restore asks for the current admin password when an admin already exists
-- 📐 Developer credit now visible in landscape mode
-- 🔠 Larger title on the login screen
 - 🚀 Release workflow now attaches the APK for tags with or without `v`
-- 🆕 new animation featuris.
 
 </td>
 </tr>
