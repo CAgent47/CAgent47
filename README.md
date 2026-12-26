@@ -97,7 +97,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Status-In%20development-2ea44f?style=for-the-badge" alt="Status"/>
-  <img src="https://img.shields.io/badge/Version-1.7.0-f64f59?style=for-the-badge" alt="Version"/>
+  <img src="https://img.shields.io/badge/Version-1.7.1-f64f59?style=for-the-badge" alt="Version"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
@@ -113,7 +113,7 @@
 - 🎡 Prize wheel with configurable prizes, counts and colors
 - 🎬 Animated, show-style experience: wheel entrance, spin stage, neon login screen
 - 🛠️ Admin panel: customers, prizes, wheel layout, purchase sections
-- 🔒 Admin login with temporary lockout after failed attempts
+- 🔒 Hardened admin login: lockout after failed attempts and automatic logout when idle
 - 💾 One-tap JSON backup to the Download folder
 - ♻️ Restore that finds the newest backup by itself (also from the admin login screen after a reinstall)
 - 📴 Fully offline, Persian RTL interface
@@ -122,25 +122,22 @@
 </td>
 <td valign="top" width="50%">
 
-### 🆕 What's new in 1.7.0
+### 🆕 What's new in 1.7.1
 
-- 🎡 Wheel entrance: it grows into place while turning and the prizes pop in one by one
-- 🎯 Spin stage: buttons fade away and the wheel glides to the center of the screen, with a pointer that swings naturally and a small wind-up before the launch
-- ✨ Neon gold focus on fields with tiny sparks running around the border
-- 🔘 Animated buttons: light sweep, press ripple and a breathing spin button
-- 🏷️ Bigger login hero: logo, title and a typewriter line that never stops
-- 💻 Terminal-style developer credit (`$ Developer: CAgent_47` with a block cursor)
-- 🖼️ Landscape screens (tablet, laptop, TV) use a two-column login with the form on the right
-- 🎨 Purchase section placeholder is grey, the chosen section is white
-- ⚙️ Respects the "reduce animations" setting
+- ▶️ The ⋮ menu is now an arrow tab in the screen corner that slides out the admin panel button
+- 🛡️ WebView debugging off, no `INTERNET` permission, Android app backup off
+- 🔐 Stronger password hashing, 15-minute idle logout, lockout that survives restarts
+- ✅ Backups are validated value by value before restoring
+- 🗃️ Tidier data: consistent Persian text, registration dates, newest activity first
+- 🖥️ The desktop preview server only accepts connections from the same computer
 
 **Also since 1.6.5**
 
+- 🎡 Animated wheel entrance and spin stage
+- ✨ Neon gold focus on fields and animated buttons
+- 🖼️ Two-column login on landscape screens
 - 🐛 Fixed editing customers who already played
 - 🔄 Backup format moved to JSON (old `.db` backups still restore)
-- 🔍 Restore auto-detects the latest backup in Download
-- 🔐 Login-screen restore asks for the current admin password when an admin already exists
-- 🚀 Release workflow now attaches the APK for tags with or without `v`
 
 </td>
 </tr>
@@ -160,6 +157,7 @@
 <!-- ============================ END OF BLOCK ============================ -->
 
 ---
+
 
 ## 📊 GitHub Stats
 
